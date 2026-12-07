@@ -203,12 +203,12 @@ def aesthetica_builder(topic: str) -> str: # topic is a string that returns a st
     """
 
     images = [
-        "images/coding.jpg",
-        "images/electronic_vehicles.jpg",
-        "images/energy.jpg",
-        "images/development.jpg",
-        "images/robotics.jpg",
-        "images/data.jpg",]
+        "WebDevLabs3_4/images/coding.jpg",
+        "WebDevLabs3_4/images/electronic_vehicles.jpg",
+        "WebDevLabs3_4/images/energy.jpg",
+        "WebDevLabs3_4/images/development.jpg",
+        "WebDevLabs3_4/images/robotics.jpg",
+        "WebDevLabs3_4/images/data.jpg",]
 
     for image in images:
         if topic.lower() in image.lower():
